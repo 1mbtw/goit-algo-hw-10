@@ -5,10 +5,10 @@
 Goal: make as many drinks as possible with limited resources.
 
 Constraints:
-- Water: 2*Lemonade + 1*Fruit_Juice <= 100
-- Sugar: 1*Lemonade <= 50
-- Lemon juice: 1*Lemonade <= 30
-- Fruit puree: 2*Fruit_Juice <= 40
+- Water: `2*Lemonade + 1*Fruit_Juice <= 100`
+- Sugar: `1*Lemonade <= 50`
+- Lemon juice: `1*Lemonade <= 30`
+- Fruit puree: `2*Fruit_Juice <= 40`
 
 Optimal plan (integer units):
 - Lemonade = 30
